@@ -49,16 +49,6 @@ Bugs, balance notes, and ideas: join the Discord — [yab1oko mods](https://disc
 ## License
 [MIT](LICENSE) — free to use, modify, and redistribute. Keep the copyright notice.
 
-## Build
-Java 17+. From the project root:
-
-```bat
-gradlew.bat :forge:build
-gradlew.bat :fabric:build
-```
-
-Jars land in `forge/build/libs` and `fabric/build/libs`.
-
 ## Config
 `config/moves.json`, the Mods menu **Config** button (Forge), or `/moves` in-world.
 Costs list their defaults; change any value without restarting.
